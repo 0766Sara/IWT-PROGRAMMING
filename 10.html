@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accessible Student Portal</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+        body {
+            margin: 0;
+            background-color: #f4f7fb;
+            color: #222;
+            line-height: 1.6;
+        }
+        header, footer {
+            background-color: #173b70;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        nav {
+            background-color: #2456a6;
+            padding: 15px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            margin: 10px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+        a:focus, button:focus, input:focus,
+        select:focus, textarea:focus {
+            outline: 3px solid orange;
+            outline-offset: 3px;
+        }
+        main {
+            width: 90%;
+            max-width: 1000px;
+            margin: 25px auto;
+        }
+        section {
+            background-color: white;
+            padding: 25px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+        }
+        h2 {
+            color: #173b70;
+        }
+        .cards {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        .card {
+            background-color: #eaf1ff;
+            padding: 20px;
+            border-radius: 8px;
+            flex: 1;
+            min-width: 200px;
+        }
+        button {
+            background-color: #2456a6;
+            color: white;
+            padding: 12px 18px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #173b70;
+        }
+        form {
+            max-width: 500px;
+        }
+        label {
+            display: block;
+            margin-top: 12px;
+            font-weight: bold;
+        }
+        input, select, textarea {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            border: 1px solid #777;
+            border-radius: 5px;
+        }
+        #message {
+            color: green;
+            font-weight: bold;
+        }
+        .skip-link {
+            position: absolute;
+            left: -9999px;
+        }
+        .skip-link:focus {
+            position: static;
+            display: inline-block;
+            background: yellow;
+            color: black;
+            padding: 10px;
+        }
+        @media (max-width: 600px) {
+            nav a {
+                display: inline-block;
+                margin: 8px;
+            }
+            .cards {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <a href="#maincontent" class="skip-link">
+        Skip to main content
+    </a>
+    <header>
+        <h1>College Student Portal</h1>
+        <p>Learn, Explore and Achieve</p>
+    </header>
+    <nav aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#dashboard">Dashboard</a>
+        <a href="#courses">Courses</a>
+        <a href="#announcements">Announcements</a>
+        <a href="#feedback">Feedback</a>
+    </nav>
+    <main id="maincontent">
+        <section id="home">
+            <h2>Welcome to Student Portal</h2>
+            <img src="college.jpg"
+                 alt="Students learning together in a college classroom"
+                 width="300">
+            <p>
+                Access your academic information, courses,
+                announcements and student services easily.
+            </p>
+            <button type="button"
+                onclick="alert('Welcome to the Student Portal!')">
+                Get Started
+            </button>
+        </section>
+        <section id="dashboard">
+            <h2>Student Dashboard</h2>
+            <div class="cards">
+                <article class="card">
+                    <h3>My Courses</h3>
+                    <p>View your enrolled courses and study material.</p>
+                    <a href="#courses">View Courses</a>
+                </article>
+                <article class="card">
+                    <h3>Attendance</h3>
+                    <p>Check your attendance information.</p>
+                    <button type="button"
+                        onclick="alert('Attendance section opened!')">
+                        Check Attendance
+                    </button>
+                </article>
+
+                <article class="card">
+                    <h3>Student Services</h3>
+                    <p>Access academic support and campus services.</p>
+                    <button type="button"
+                        onclick="alert('Student services opened!')">
+                        Explore Services
+                    </button>
+                </article>
+            </div>
+        </section>
+        <section id="courses">
+            <h2>My Courses</h2>
+            <ul>
+                <li>Computer Programming</li>
+                <li>Web Technologies</li>
+                <li>Mathematics</li>
+                <li>Communication Skills</li>
+            </ul>
+        </section>
+        <section id="announcements">
+            <h2>Announcements</h2>
+            <ul>
+                <li>Internal assessment schedule is available.</li>
+                <li>Check your updated class timetable.</li>
+                <li>Submit assignments before the deadline.</li>
+            </ul>
+        </section>
+        <section id="feedback">
+            <h2>Feedback Form</h2>
+            <p>Please share your feedback to help us improve.</p>
+            <form id="feedbackForm">
+                <label for="studentname">Student Name:</label>
+                <input type="text" id="studentname"
+                       name="studentname"
+                       autocomplete="name"
+                       required>
+                <label for="email">Email Address:</label>
+                <input type="email" id="email"
+                       name="email"
+                       autocomplete="email"
+                       required>
+                <label for="rating">Portal Rating:</label>
+                <select id="rating" name="rating" required>
+                    <option value="">Select your rating</option>
+                    <option value="excellent">Excellent</option>
+                    <option value="good">Good</option>
+                    <option value="average">Average</option>
+                    <option value="poor">Poor</option>
+                </select>
+                <label for="comments">Your Feedback:</label>
+                <textarea id="comments" name="comments"
+                          rows="4" required></textarea>
+                <button type="submit">Submit Feedback</button>
+            </form>
+            <p id="message" role="status" aria-live="polite"></p>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 College Student Portal</p>
+        <p>Accessible and user-friendly student services</p>
+    </footer>
+    <script>
+        const form = document.getElementById("feedbackForm");
+        const message = document.getElementById("message");
+        form.addEventListener("submit", function(event) {
+            event.preventDefault();
+            message.textContent =
+                "Thank you! Your feedback has been submitted successfully.";
+            form.reset();
+        });
+    </script>
+</body>
+</html>
