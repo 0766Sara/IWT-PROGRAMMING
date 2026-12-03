@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>News Portal</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+        }
+        header {
+            background-color: darkblue;
+            color: white;
+            padding: 2vh 3vw;
+            text-align: center;
+        }
+        header h1 {
+            font-size: 2rem;
+        }
+        nav {
+            background-color: black;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 2rem;
+            padding: 1rem;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 1rem;
+        }
+        .container {
+            width: 90%;
+            margin: 2rem auto;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+        }
+        .news {
+            background-color: white;
+            padding: 1.5rem;
+            width: 60%;
+            border-radius: 10px;
+        }
+        .sidebar {
+            background-color: lightblue;
+            padding: 1.5rem;
+            width: 35%;
+            border-radius: 10px;
+        }
+        .news img {
+            width: 100%;
+            height: 30vh;
+            object-fit: cover;
+        }
+        h2 {
+            color: darkblue;
+        }
+        @media (max-width: 768px) {
+            .container {
+                flex-direction: column;
+            }
+            .news, .sidebar {
+                width: 100%;
+            }
+            header h1 {
+                font-size: 1.7rem;
+            }
+        }
+        @media (max-width: 480px) {
+            header h1 {
+                font-size: 1.4rem;
+            }
+            nav {
+                flex-direction: column;
+align-items: center;
+                gap: 1rem;
+            }
+            .container {
+                width: 95%;
+                gap: 1rem;
+            }
+            .news, .sidebar {
+                padding: 1rem;
+            }
+            .news img {
+                height: 20vh;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>DAILY NEWS PORTAL</h1>
+        <p>Your Source of Latest News</p>
+    </header>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">National</a>
+        <a href="#">Sports</a>
+        <a href="#">Technology</a>
+        <a href="#">Entertainment</a>
+    </nav>
+    <div class="container">
+        <div class="news">
+            <h2>Latest Technology News</h2>
+            <img src="news.webp"
+                 alt="Technology News">
+            <h3>Technology is Changing the World</h3>
+            <p>
+                Technology is developing rapidly and changing
+                the way people communicate, learn and work.
+                New innovations are making life easier.
+            </p>
+        </div>
+        <div class="sidebar">
+            <h2>Trending News</h2>
+            <ul>
+                <li>Latest Sports Updates</li>
+                <li>New Technology Trends</li>
+                <li>Education News</li>
+                <li>Entertainment Updates</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>
