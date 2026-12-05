@@ -1,0 +1,80 @@
+1. Aim
+
+To understand Client–Server Architecture and observe HTTP requests and responses using Browser Developer Tools.
+2. Introduction
+
+Client–Server Architecture is a network architecture in which two main components, the client and the server, communicate with each other to exchange information and provide services.
+•	Client: A device or application that requests information or services from a server. Example: Google Chrome.
+•	Server: A computer or system that receives client requests, processes them, and sends back responses.
+•	Network: Connects the client and server and allows them to communicate.
+3. Working of Client–Server Architecture
+
+The working process is:
+1.	The user enters a website URL in the browser.
+2.	The browser (client) sends an HTTP request to the web server.
+3.	The server receives and processes the request.
+4.	The server may retrieve information from a database.
+5.	The server sends an HTTP response to the client.
+6.	The browser displays the requested webpage.
+Example: When you open www.google.com, your browser requests the Google webpage, and Google's server sends the required content back.
+4. What is HTTP?
+
+HTTP stands for HyperText Transfer Protocol.
+It is a communication protocol used between clients and servers to transfer web resources such as HTML pages, images, and other data.
+There are two important parts:
+A. HTTP Request:
+
+An HTTP request is a message sent by the client to the server to request a resource or perform an action.
+Important components:
+•	Request Method: Specifies the action.
+•	URL: Address of the requested resource.
+•	Headers: Provide additional information about the request.
+•	Body: Contains data sent to the server, when required.
+Common HTTP methods:
+Method	Purpose
+GET	Retrieve data
+POST	Send data
+PUT	Update or replace data
+DELETE	Delete data
+B. HTTP Response:
+
+An HTTP response is the message sent by the server back to the client after processing a request.
+Important components:
+•	Status Code: Indicates the result of the request.
+•	Headers: Provide information about the response.
+•	Body: Contains the requested content or response data.
+Common HTTP status codes:
+Status Code	Meaning
+200	OK – Request successful
+201	Created – Resource created
+301	Moved Permanently
+400	Bad Request
+401	Unauthorized
+403	Forbidden
+404	Not Found
+500	Internal Server Error
+5. Browser Developer Tools
+
+Browser Developer Tools are built-in tools available in web browsers such as Google Chrome. They help developers inspect and debug websites.
+The Network tab allows us to observe HTTP requests and responses.
+6. Observations
+
+After performing the experiment, you may observe the following information:
+Parameter	Observation
+Website	Wikipedia
+Request Method	GET (for a typical page request)
+Status Code	200 (for a successful request)
+Protocol	HTTPS
+Request	Sent by browser
+Response	Received from server
+Response Content	HTML, CSS, JavaScript, images, etc.
+Note: Actual observations may vary depending on the request selected and the website's response.
+7. Difference Between HTTP Request and HTTP Response
+HTTP Request	HTTP Response
+Sent by client	Sent by server
+Requests a resource	Provides the requested resource or result
+Contains request method	Contains status code
+Contains request headers	Contains response headers
+May contain a request body	May contain a response body
+8. Result
+Successfully understood Client–Server Architecture and learned how to observe HTTP requests and responses using Google Chrome Developer Tools (Network tab).
